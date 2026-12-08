@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Sammlerbox",
+    "slug": "sammlerbox",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.sammlerbox"
+    },
+    "android": {
+      "package": "com.example.sammlerbox"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Sammlerbox braucht Zugriff auf deine Fotos, um sie Einträgen hinzuzufügen.",
+          "cameraPermission": "Sammlerbox braucht die Kamera, um Gegenstände zu fotografieren."
+        }
+      ],
+      "expo-sqlite"
+    ]
+  }
+}
